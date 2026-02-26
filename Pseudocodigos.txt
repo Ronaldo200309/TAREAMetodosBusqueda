@@ -1,0 +1,52 @@
+
+BusquedaLineal
+
+INICIO
+
+    Definir i como entero
+
+    Para i desde 0 hasta tamaño del arreglo - 1 hacer
+        
+        Si arreglo[i] es igual al valor que se quiere buscar Entonces
+            Mostrar "Número encontrado"
+            Retornar la posición i
+        Fin Si
+
+    Fin Para
+
+    Mostrar "Número no encontrado"
+    Retornar -1
+
+FIN
+
+
+
+BusquedaBinaria
+
+INICIO
+
+    Definir izquierda como 0
+    Definir derecha como tamaño del arreglo - 1
+
+    Mientras izquierda sea menor o igual que derecha hacer
+
+        Calcular medio = (izquierda + derecha) / 2
+
+        Si arreglo[medio] es igual al valor que se quiere buscar Entonces
+            Mostrar "Número encontrado"
+            Retornar medio
+
+        Sino Si arreglo[medio] es menor que el valor buscado Entonces
+            izquierda = medio + 1
+
+        Sino
+            derecha = medio - 1
+
+        Fin Si
+
+    Fin Mientras
+
+    Mostrar "Número no encontrado"
+    Retornar -1
+
+FIN
